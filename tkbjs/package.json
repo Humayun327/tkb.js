@@ -1,0 +1,40 @@
+{
+  "name": "tkbjs",
+  "version": "1.0.0",
+  "description": "Tkbjs - A modern full-stack CLI framework for Node.js projects",
+  "main": "index.js",
+  "bin": {
+    "create-bootstrap": "./bin/create-template.js",
+    "create-tailwind": "./bin/create-template.js",
+    "create-blank": "./bin/create-template.js",
+    "tkbjs-start": "./bin/tkbjs-start.js",
+    "add-mongoose": "./bin/add-db.js",
+    "add-sqlite": "./bin/add-db.js",
+    "add-mysql": "./bin/add-db.js",
+    "add-mariadb": "./bin/add-db.js",
+    "add-postgresql": "./bin/add-db.js",
+    "add-postgres": "./bin/add-db.js",
+    "add-express": "./bin/add-backend.js",
+    "add-django": "./bin/add-backend.js",
+    "add-flask": "./bin/add-backend.js",
+    "add-security": "./bin/add-security.js"
+  },
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "execa": "^5.1.1",
+    "fs-extra": "^11.4.1",
+    "gradient-string": "^2.0.2",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  },
+  "keywords": [
+    "cli",
+    "framework",
+    "fullstack",
+    "tkbjs",
+    "scaffold"
+  ],
+  "author": "Tkbjs",
+  "license": "MIT"
+}
