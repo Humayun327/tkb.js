@@ -1,4 +1,4 @@
-# ⚡ Tkbjs — Full-Stack CLI Framework
+# Tkbjs — Full-Stack CLI Framework
 
 > The modern Node.js CLI framework. Scaffold, secure, and deploy full-stack projects in one command.
 
@@ -8,7 +8,7 @@
 **
 npm link
 
-## 🚀 Create a New Project
+## Create a New Project
 
 ```bash
 npx create-bootstrap myproject tkbjs   # Bootstrap 5 UI
@@ -18,7 +18,7 @@ npx create-blank     myproject tkbjs   # Bare starter
 
 ---
 
-## ▶️ Start the Server
+## Start the Server
 
 ```bash
 cd myproject
@@ -40,7 +40,7 @@ Terminal output:
 
 ---
 
-## 🔒 Add Full Security (Recommended)
+##  Add Full Security (Recommended)
 
 Run inside your project folder:
 
@@ -203,15 +203,15 @@ const { query, run, getDb } = require('../db/sqlite');
 
 | Database | Free Provider | Works in different countries |
 |---|---|---|
-| MongoDB | [mongodb.com/atlas](https://mongodb.com/atlas) ✅ |
-| MySQL | [db4free.net](https://db4free.net) | ✅ Yes |
-| MariaDB | [PlanetScale](https://planetscale.com) | ✅ Yes |
-| PostgreSQL | [neon.tech](https://neon.tech) | ✅ Yes |
-| SQLite | Built-in file — no cloud needed | ✅ Always |
+| MongoDB | [mongodb.com/atlas](https://mongodb.com/atlas) |
+| MySQL | [db4free.net](https://db4free.net) | Yes |
+| MariaDB | [PlanetScale](https://planetscale.com) | Yes |
+| PostgreSQL | [neon.tech](https://neon.tech) | Yes |
+| SQLite | Built-in file — no cloud needed | Always |
 
 ---
 
-## 🛠️ Add a Backend
+##  Add a Backend
 
 ```bash
 npx add-express     # Node.js / Express
@@ -221,7 +221,7 @@ npx add-flask       # Python / Flask
 
 ---
 
-## ⚙️ All Commands
+##  All Commands
 
 | Command | Description |
 |---|---|
@@ -242,7 +242,7 @@ npx add-flask       # Python / Flask
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 myproject/
@@ -282,7 +282,7 @@ myproject/
 
 ---
 
-## 🌍 Environment Variables
+##  Environment Variables
 
 `.env` is auto-created and auto-updated by each command:
 
@@ -325,11 +325,11 @@ PG_SSL=false
 SQLITE_PATH=./data/app.db
 ```
 
-> ⚠️ Never commit your `.env` file. Always commit `.env.example` instead.
+> Never commit your `.env` file. Always commit `.env.example` instead.
 
 ---
 
-## 📋 Requirements
+##  Requirements
 
 - **Node.js** v16 or higher
 - **npm** v7 or higher
@@ -337,6 +337,6 @@ SQLITE_PATH=./data/app.db
 
 ---
 
-## 📄 License
+##  License
 
 MIT © Tkbjs
